@@ -28,6 +28,11 @@ npm run build
 npm run preview
 ```
 
+## Deployment
+The app is deployed to GitHub Pages at
+https://dirghayukc.github.io/dirghayu-kc-skycast-weather-app/.
+Pushing to the `main` branch triggers the GitHub Actions deployment workflow.
+
 ## API
 The application uses the Open-Meteo forecast endpoint:
 `https://api.open-meteo.com/v1/forecast`
